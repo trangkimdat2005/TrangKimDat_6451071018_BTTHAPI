@@ -1,0 +1,17 @@
+# Environment Variables
+.env
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# Build
+bin/
+obj/

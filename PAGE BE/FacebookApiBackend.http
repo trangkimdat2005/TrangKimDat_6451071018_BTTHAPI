@@ -1,0 +1,6 @@
+@FacebookApiBackend_HostAddress = http://localhost:5269
+
+GET {{FacebookApiBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
